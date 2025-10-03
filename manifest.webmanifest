@@ -1,0 +1,12 @@
+{
+  "name": "Game Endless Runner ",
+  "short_name": "Game Endless Runner ",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
